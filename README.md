@@ -1,30 +1,50 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Taster
-===============================================================================================================================
+<div align="center">
 
-Amateur Software Developer
---------------------------
+<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0b1220,55:0e7490,100:22d3ee&text=tasterc&fontColor=ffffff&fontSize=64&fontAlignY=38&desc=engine%20programmer%20%C2%B7%20Twin%20Mountains%20Interactive&descAlignY=60&descSize=16&animation=fadeIn" alt="tasterc" width="100%" />
 
-I've been learning coding for 6 years, starting with C and Python. I stopped a few months ago and am only now starting to get back into it.
+<a href="https://github.com/twinmtns">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=620&lines=Building+Wolframite+3D+%E2%80%94+a+C%2B%2B23+game+engine;Vulkan+%C2%B7+D3D12+%C2%B7+ECS+%C2%B7+Jolt+%C2%B7+Luau;Everything+ships+from+%40twinmtns+%E2%86%92" alt="What I'm building" />
+</a>
 
-* 🌍  I'm based in France
-* ✉️  You can contact me at [tasterc@proton.me](mailto:tasterc@proton.me)
+<br/><br/>
 
-<p align="left">
-<a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/c-colored.svg" alt="C" title="C" width="36" height="36" /></a><a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" alt="C++" title="C++" width="36" height="36" /></a><a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" alt="Python" title="Python" width="36" height="36" /></a><a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" alt="Git" title="Git" width="36" height="36" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" title="VS Code" width="36" height="36" /></a><a href="https://developer.apple.com/xcode/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/xcode-colored.svg" alt="XCode" title="XCode" width="36" height="36" /></a><a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" alt="MySQL" title="MySQL" width="36" height="36" /></a><a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" alt="PostgreSQL" title="PostgreSQL" width="36" height="36" /></a><a href="https://www.linux.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/linux-colored.svg" alt="Linux" title="Linux" width="36" height="36" /></a><a href="https://apple.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/macos-colored-dark.svg" alt="MacOS" title="MacOS" width="36" height="36" /></a>
+<a href="https://github.com/twinmtns"><img src="https://img.shields.io/badge/%E2%9B%B0%EF%B8%8F%20Twin%20Mountains%20Interactive-go%20to%20the%20org-22d3ee?style=for-the-badge&labelColor=0b1220" alt="Twin Mountains Interactive" /></a>
+<a href="https://wolframite3d.com"><img src="https://img.shields.io/badge/Wolframite%203D-engine-0e7490?style=for-the-badge&labelColor=0b1220" alt="Wolframite 3D" /></a>
+<a href="mailto:git@twinmtns.com"><img src="https://img.shields.io/badge/git%40twinmtns.com-contact-1c1917?style=for-the-badge&labelColor=0b1220" alt="Contact" /></a>
+
+</div>
+
+---
+
+> [!TIP]
+> My personal account stays quiet on purpose. The real work lives at **[@twinmtns](https://github.com/twinmtns)**: engine, tools and games.
+
+### ⚙️ Now
+
+```text
+studio     Twin Mountains Interactive   (Jura, France)
+engine     Wolframite 3D                C++23 · Vulkan / D3D12 · Windows + Linux
+focus      renderer, physics, audio, editor tooling
+shipping   signed commits, squash merges, green CI or nothing
+```
+
+### 🧰 Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=cpp,c,cmake,vulkan,python,lua,git,githubactions,linux,windows,vscode,visualstudio&theme=dark&perline=12" alt="Stack" />
 </p>
 
-### Socials
+### 📈 Signal
 
-<p align="left"> <a href="https://www.github.com/tasterc" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a></p>
-<a href="https://www.github.com/tasterc" target="_blank" rel="noreferrer"><img
-src="https://img.shields.io/github/followers/tasterc?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917" /></a>
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=tasterc&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0b1220&title_color=22d3ee&icon_color=22d3ee&text_color=e5e7eb&ring_color=0e7490" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=tasterc&hide_border=true&background=0b1220&ring=22d3ee&fire=22d3ee&currStreakNum=e5e7eb&currStreakLabel=22d3ee&sideNums=e5e7eb&sideLabels=9ca3af&dates=9ca3af&stroke=1f2937" alt="Streak" />
+</p>
 
-### Badges
+<div align="center">
 
-<b>My GitHub Stats</b>
+<sub>⛰️⛰️ &nbsp; Head over to <a href="https://github.com/twinmtns"><b>github.com/twinmtns</b></a> &nbsp; ⛰️⛰️</sub>
 
-<a href="http://www.github.com/tasterc"><img src="https://github-readme-stats.vercel.app/api?username=tasterc&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="tasterc's GitHub stats" /></a>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=90&section=footer&color=0:22d3ee,45:0e7490,100:0b1220" alt="" width="100%" />
 
-<a href="http://www.github.com/tasterc"><img src="https://github-readme-streak-stats.herokuapp.com/?user=tasterc&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
-
-<a href="https://github.com/tasterc" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tasterc&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+</div>
